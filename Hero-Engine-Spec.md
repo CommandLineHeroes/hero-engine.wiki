@@ -27,24 +27,22 @@ On with the show!
 
 **Table of Contents**
 <!-- to update the table of contents, run doctoc on this file.  find doctoc here: https://github.com/thlorenz/doctoc -->
+
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
-  - [Chapter](#chapter)
-  - [Room](#room)
-    - [Room's custom Tiled properties](#rooms-custom-tiled-properties)
-  - [Threshold](#threshold)
-    - [Threshold's custom Tiled properties](#thresholds-custom-tiled-properties)
-  - [ThresholdEnterPosition](#thresholdenterposition)
-    - [ThresholdEnterPosition's custom Tiled properties](#thresholdenterpositions-custom-tiled-properties)
-  - [Object](#object)
-    - [Object's custom Tiled properties](#objects-custom-tiled-properties)
-  - [Event Listeners and Handlers](#event-listeners-and-handlers)
-  - [Events](#events)
-- [NOTES](#notes)
-  - [Tiled Object Templates](#tiled-object-templates)
-  - [Scribbles & Notes](#scribbles--notes)
+- [Chapter](#chapter)
+- [Room](#room)
+  - [Room's custom Tiled properties](#rooms-custom-tiled-properties)
+- [Threshold](#threshold)
+  - [Threshold's custom Tiled properties](#thresholds-custom-tiled-properties)
+- [ThresholdEnterPosition](#thresholdenterposition)
+  - [ThresholdEnterPosition's custom Tiled properties](#thresholdenterpositions-custom-tiled-properties)
+- [Object](#object)
+  - [Object's custom Tiled properties](#objects-custom-tiled-properties)
+- [Event Listeners and Handlers](#event-listeners-and-handlers)
+- [Events](#events)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
